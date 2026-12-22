@@ -157,19 +157,19 @@ data class ButtonStyle(
 
 val DefaultButtonStyleConfig = StyleConfig(
     alpha = 1f,
-    backgroundColor = Color.Black.copy(alpha = 0.5f),
+    backgroundColor = Color.White.copy(alpha = 0.18f),
     contentColor = Color.White,
     fontSize = null,
-    borderWidth = 0,
-    borderColor = Color.White,
-    borderRadius = ButtonShape(0f),
+    borderWidth = 1,
+    borderColor = Color.White.copy(alpha = 0.55f),
+    borderRadius = ButtonShape(16f),
     pressedAlpha = 1f,
-    pressedBackgroundColor = Color.Gray.copy(alpha = 0.7f),
+    pressedBackgroundColor = Color.White.copy(alpha = 0.40f),
     pressedContentColor = Color.White,
     pressedFontSize = null,
-    pressedBorderWidth = 0,
+    pressedBorderWidth = 1,
     pressedBorderColor = Color.White,
-    pressedBorderRadius = ButtonShape(0f)
+    pressedBorderRadius = ButtonShape(16f)
 )
 
 val DefaultButtonStyle = ButtonStyle(

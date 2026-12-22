@@ -341,9 +341,9 @@ private fun <E: TitledNavKey> TopBar(
                 val maxLines = 1
 
                 if (parent == null) {
-                    if (festivals.isEmpty()) {
+                    if (true) {
                         Text(
-                            text = BuildKeys.LAUNCHER_IDENTIFIER,
+                            text = BuildKeys.LAUNCHER_IDENTIFIER + " (Unofficial Modified Version)",
                             style = style,
                             softWrap = softWarp,
                             maxLines = maxLines
