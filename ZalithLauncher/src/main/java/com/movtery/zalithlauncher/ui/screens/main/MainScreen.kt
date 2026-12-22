@@ -231,6 +231,10 @@ fun MainScreen(
                     )
                 }
 
+                if (inLauncherScreen) {
+                    FrostEffects(modifier = Modifier.fillMaxSize())
+                }
+
                 TaskMenu(
                     isExpanded = isTaskMenuExpanded,
                     modifier = Modifier
